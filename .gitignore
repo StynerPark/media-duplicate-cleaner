@@ -1,0 +1,7 @@
+﻿outputs/
+*.zip
+*.exe
+*.pdb
+*.dll
+*.json
+*.log
